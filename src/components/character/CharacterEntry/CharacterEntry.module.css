@@ -1,0 +1,233 @@
+/* Character entry component styles with dark/light theme support */
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 48px;
+  max-width: 600px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 0 0 16px 0;
+  color: var(--foreground);
+  font-family: var(--font-geist-sans);
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  color: var(--foreground);
+  opacity: 0.8;
+  margin: 0;
+  font-family: var(--font-geist-sans);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  width: 100%;
+  margin-bottom: 48px;
+}
+
+.optionCard {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  text-align: center;
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0 0 12px 0;
+  color: var(--foreground);
+  font-family: var(--font-geist-sans);
+}
+
+.cardDescription {
+  font-size: 1rem;
+  color: var(--foreground);
+  opacity: 0.8;
+  margin: 0 0 24px 0;
+  flex-grow: 1;
+  font-family: var(--font-geist-sans);
+}
+
+.actionButton {
+  width: 100%;
+  margin-top: auto;
+}
+
+.levelInputContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: auto;
+}
+
+.levelLabel {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--foreground);
+  font-family: var(--font-geist-sans);
+  text-align: center;
+}
+
+.levelValue {
+  display: inline-block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--foreground);
+  margin-left: 8px;
+  min-width: 50px;
+}
+
+.levelSlider {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--gray-alpha-200, rgba(0, 0, 0, 0.08));
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+
+/* Webkit (Chrome, Safari, Edge) */
+.levelSlider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--foreground);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.levelSlider::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 0 4px var(--gray-alpha-100, rgba(0, 0, 0, 0.05));
+}
+
+/* Firefox */
+.levelSlider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--foreground);
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.levelSlider::-moz-range-thumb:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 0 4px var(--gray-alpha-100, rgba(0, 0, 0, 0.05));
+}
+
+/* Firefox track */
+.levelSlider::-moz-range-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 4px;
+  background: var(--gray-alpha-200, rgba(0, 0, 0, 0.08));
+}
+
+.levelRange {
+  display: flex;
+  justify-content: space-between;
+  margin-top: -8px;
+}
+
+.rangeLabel {
+  font-size: 0.875rem;
+  color: var(--foreground);
+  opacity: 0.6;
+  font-family: var(--font-geist-sans);
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.errorMessage {
+  color: #dc2626;
+  font-size: 0.875rem;
+  margin: 12px 0 0 0;
+  font-family: var(--font-geist-sans);
+}
+
+.footer {
+  text-align: center;
+  max-width: 600px;
+}
+
+.footerText {
+  font-size: 0.875rem;
+  color: var(--foreground);
+  opacity: 0.6;
+  margin: 0;
+  font-family: var(--font-geist-sans);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 16px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+  }
+
+  .subtitle {
+    font-size: 1.125rem;
+  }
+
+  .options {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .levelInputContainer {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 2rem;
+  }
+
+  .subtitle {
+    font-size: 1rem;
+  }
+
+  .cardTitle {
+    font-size: 1.25rem;
+  }
+
+  .cardDescription {
+    font-size: 0.875rem;
+  }
+}

@@ -1,0 +1,43 @@
+/* Card component styles with dark/light theme support */
+
+.card {
+  /* Base card styles */
+  border-radius: 12px;
+  padding: 24px;
+  font-family: var(--font-geist-sans);
+  transition: all 0.2s ease;
+}
+
+/* Card variants */
+.default {
+  background-color: var(--background);
+  border: 1px solid var(--gray-alpha-200, rgba(0, 0, 0, 0.08));
+}
+
+.elevated {
+  background-color: var(--background);
+  border: 1px solid var(--gray-alpha-200, rgba(0, 0, 0, 0.08));
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.outlined {
+  background-color: transparent;
+  border: 2px solid var(--gray-alpha-200, rgba(0, 0, 0, 0.08));
+}
+
+/* Hover effects */
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Dark theme adjustments */
+@media (prefers-color-scheme: dark) {
+  .elevated {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  }
+
+  .card:hover {
+    box-shadow: 0 8px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+  }
+}

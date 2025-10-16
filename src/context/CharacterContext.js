@@ -2,6 +2,8 @@
  * @fileoverview React Context for managing single character state
  */
 
+"use client";
+
 import { createContext, useContext, useReducer, useEffect } from 'react';
 import { loadCharacter, saveCharacter } from '../lib/storage/localStorage.js';
 
