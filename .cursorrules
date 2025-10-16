@@ -1,0 +1,67 @@
+# Cursor Rules for Next.js Project
+
+## Project Overview
+This is a Next.js 15.5.5 project using React 19.1.0 with the App Router architecture. The project is named "2014-5e" and uses modern Next.js features including Turbopack for development.
+
+## Technology Stack
+- **Framework**: Next.js 15.5.5 with App Router
+- **React**: 19.1.0
+- **Styling**: CSS Modules + Global CSS
+- **Fonts**: Geist Sans and Geist Mono from Google Fonts
+- **Build Tool**: Turbopack (enabled in dev and build scripts)
+
+## Project Structure
+- `src/app/` - App Router directory with layout.js, page.js, and styles
+- `public/` - Static assets (SVG icons)
+- `src/app/globals.css` - Global styles with dark mode support
+- `src/app/page.module.css` - Component-specific styles using CSS Modules
+
+## Code Style Guidelines
+
+### JavaScript/React
+- Use functional components with modern React patterns
+- Prefer arrow functions for components
+- Use proper prop destructuring
+- Follow Next.js App Router conventions
+- Use `next/image` for optimized images
+- Implement proper metadata for SEO
+
+### CSS/Styling
+- Use CSS Modules for component-specific styles
+- Follow BEM-like naming conventions
+- Implement responsive design with mobile-first approach
+- Support both light and dark themes using CSS custom properties
+- Use CSS Grid and Flexbox for layouts
+
+### File Organization
+- Keep components in appropriate directories
+- Use descriptive file names
+- Group related files together
+- Follow Next.js App Router file conventions
+
+## Development Guidelines
+- Always use TypeScript-style JSDoc comments for better IntelliSense
+- Implement proper error boundaries
+- Use Next.js built-in optimizations (Image, Font, etc.)
+- Follow accessibility best practices
+- Test responsive design on multiple screen sizes
+
+## Performance Considerations
+- Optimize images using Next.js Image component
+- Use proper font loading strategies
+- Implement code splitting where appropriate
+- Minimize bundle size
+- Use Turbopack for faster development builds
+
+## Accessibility
+- Use semantic HTML elements
+- Implement proper ARIA labels
+- Ensure keyboard navigation works
+- Test with screen readers
+- Maintain proper color contrast ratios
+
+## Git Workflow
+- Use descriptive commit messages
+- Create feature branches for new functionality
+- Test changes before committing
+- Keep commits focused and atomic
