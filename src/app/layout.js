@@ -1,6 +1,8 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { CharacterProvider } from "../context/CharacterContext.js";
+import { ModalProvider } from "../context/ModalContext.js";
+import Navigation from "../components/ui/Navigation/index.js";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -22,7 +24,10 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         <CharacterProvider>
-          {children}
+          <ModalProvider>
+            <Navigation />
+            {children}
+          </ModalProvider>
         </CharacterProvider>
       </body>
     </html>
